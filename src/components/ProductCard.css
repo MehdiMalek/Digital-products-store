@@ -1,0 +1,47 @@
+/* Product Card */
+.product-card {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(12px, 2vw, 20px);
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform var(--ease), background-color var(--ease);
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+}
+
+.product-card img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.product-card h3 {
+  margin: 16px 0 8px;
+  font-size: clamp(0.95rem, 2vw, 1.1rem);
+  line-height: 1.5;
+}
+
+.product-card .price {
+  margin-bottom: 4px;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.product-card .btn {
+  width: 100%;
+  margin-top: auto; /* دکمه‌ی همه‌ی کارت‌ها هم‌تراز می‌ماند */
+  padding-inline: 10px;
+  font-size: clamp(0.82rem, 2vw, 1rem);
+}
+
+.product-card .price + .btn {
+  margin-top: 16px;
+}

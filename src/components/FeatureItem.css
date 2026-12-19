@@ -1,0 +1,22 @@
+.feature-box {
+  padding: clamp(20px, 3vw, 30px) 20px;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform var(--ease), background-color var(--ease);
+}
+
+.feature-box:hover {
+  transform: translateY(-6px);
+}
+
+.feature-box h3 {
+  margin-bottom: 12px;
+  color: var(--accent);
+}
+
+.feature-box p {
+  color: var(--muted);
+}

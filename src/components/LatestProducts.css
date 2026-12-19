@@ -1,0 +1,16 @@
+/* Latest Products Section */
+.latest-products {
+  margin-block: var(--section-gap);
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(12px, 2.5vw, 25px);
+}
+
+@media (min-width: 900px) {
+  .products {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

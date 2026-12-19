@@ -1,0 +1,166 @@
+/* ==========================================================================
+   IMLK — استایل‌های سراسری، متغیرهای رنگ و تم روشن/تاریک
+   ========================================================================== */
+
+@font-face {
+  font-family: "Vazir";
+  src: url("./assets/fonts/Vazir-Medium-FD.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  --bg: #f5f6fa;
+  --surface: #ffffff;
+  --surface-alt: #eef2ff;
+  --text: #1f2430;
+  --muted: #566074;
+  --line: rgba(15, 23, 42, 0.1);
+  --accent: #4f46e5; /* رنگ متن‌های تأکیدی (قیمت، عنوان‌ها) */
+  --btn-bg: #4f46e5;
+  --btn-bg-hover: #3730a3;
+  --btn-text: #ffffff;
+  --shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
+  --footer-bg: #1d2029;
+  --footer-text: #cfd3de;
+
+  --radius: 16px;
+  --gutter: clamp(16px, 4vw, 32px);
+  --section-gap: clamp(36px, 7vw, 72px);
+  --ease: 0.25s ease;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #0f1117;
+  --surface: #181b24;
+  --surface-alt: #1b2036;
+  --text: #e8eaf0;
+  --muted: #a6adbd;
+  --line: rgba(255, 255, 255, 0.12);
+  --accent: #a5b4fc;
+  --btn-bg: #818cf8;
+  --btn-bg-hover: #a5b4fc;
+  --btn-text: #11131c;
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+  --footer-bg: #0a0c11;
+  --footer-text: #aeb4c4;
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: "Vazir", Tahoma, system-ui, sans-serif;
+  line-height: 1.8;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color var(--ease), color var(--ease);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.container {
+  width: min(100% - 2 * var(--gutter), 1200px);
+  margin-inline: auto;
+}
+
+/* ایمیل و شماره تلفن با فونت سیستم تا ارقام لاتین بماند */
+.latin {
+  font-family: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  unicode-bidi: isolate;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 26px;
+  font-weight: 700;
+  color: var(--btn-text);
+  background: var(--btn-bg);
+  border: 0;
+  border-radius: 10px;
+  transition: background-color var(--ease), transform var(--ease);
+}
+
+.btn:hover {
+  background: var(--btn-bg-hover);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.section-title {
+  margin-bottom: clamp(20px, 4vw, 36px);
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  line-height: 1.3;
+}
+
+.skip-link {
+  position: absolute;
+  inset-inline-start: 12px;
+  top: -60px;
+  z-index: 200;
+  padding: 8px 16px;
+  color: var(--btn-text);
+  background: var(--btn-bg);
+  border-radius: 8px;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
+}

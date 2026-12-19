@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IMLK | فروشگاه اینترنتی هدفون</title>
+    <meta name="description" content="IMLK؛ فروشگاه اینترنتی هدفون و لوازم دیجیتال با ارسال سریع، پرداخت امن و ضمانت اصالت کالا." />
+    <meta name="theme-color" content="#4f46e5" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // قبل از اولین رندر اجرا می‌شود تا هنگام باز شدن صفحه، تم اشتباه یک لحظه نمایش داده نشود
+      (function () {
+        var theme = null;
+        try { theme = localStorage.getItem('imlk-theme'); } catch (e) {}
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

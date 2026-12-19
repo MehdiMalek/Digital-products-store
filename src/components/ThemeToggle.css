@@ -1,0 +1,16 @@
+.theme-toggle {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: var(--text);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  transition: background-color var(--ease), color var(--ease);
+}
+
+.theme-toggle:hover {
+  background: var(--surface-alt);
+  color: var(--accent);
+}
